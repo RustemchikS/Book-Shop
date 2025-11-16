@@ -1,0 +1,11 @@
+<resources>
+    <string name="Rub">R</string>
+    <string name="app_name">Book_Shop</string>
+    <string name="textName">Название: </string>
+    <string name="textAuthor">Автор: </string>
+    <string name="textPrice">Цена: </string>
+    <string name="textYearRelease">Год выпуска: </string>
+    <string name="textTypeCover">Тип бумаги: </string>
+    <string name="textPublish">Публикация: </string>
+    <string name="textDesc">Описание: </string>
+</resources>
